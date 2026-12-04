@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FIA WEC 世界耐力锦标赛数据助手：赛历、积分榜与赛车数据问答">
+  <title>WEC 数据站</title>
+  <link rel="icon" type="image/svg+xml" href="assets/wec-favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-logo" src="assets/wec-logo.png" alt="FIA WEC 官方标志">
+      <div>
+        <h1>WEC 数据站</h1>
+        <p class="tagline">FIA 世界耐力锦标赛 · 数据问答</p>
+      </div>
+    </div>
+    <div class="topbar-tools">
+      <label class="bg-picker">
+        <span class="visually-hidden">页面背景</span>
+        <select id="bg-select">
+          <option value="solid">纯色夜</option>
+          <option value="hero">官方主视觉</option>
+          <option value="lmgt3">LMGT3 主题</option>
+          <option value="track">赛道瞬间</option>
+        </select>
+      </label>
+      <label class="season-picker">
+        <span class="visually-hidden">赛季</span>
+        <select id="season-select"></select>
+      </label>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="chat-panel" aria-label="数据问答">
+      <div class="panel-head">
+        <h2>问数据</h2>
+        <button id="clear-history" class="ghost-btn" type="button">清空对话</button>
+      </div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="welcome">
+          <p>你好，我是 WEC 数据助手。可以问我：</p>
+          <ul>
+            <li>2026 赛季 Hypercar 制造商冠军是谁？</li>
+            <li>勒芒 24 小时在赛历的第几站？</li>
+            <li>对比 2025 和 2026 的 LMGT3 车手榜首</li>
+          </ul>
+          <p class="hint">当前收录：2025 赛历 + 积分榜 · 2026 最终积分榜（持续完善中）</p>
+        </div>
+      </div>
+      <form id="chat-form" class="chat-form">
+        <label class="visually-hidden" for="chat-input">输入问题</label>
+        <textarea id="chat-input" rows="1" placeholder="输入赛车数据问题，Enter 发送…" maxlength="4000" required></textarea>
+        <button id="send-btn" type="submit">发送</button>
+      </form>
+    </section>
+
+    <aside class="data-panel" aria-label="赛季数据">
+      <div class="panel-head">
+        <h2>赛季数据</h2>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="calendar" type="button">赛历</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="standings" type="button">积分榜</button>
+      </div>
+      <div id="tab-calendar" class="tab-body">
+        <div class="state-note">加载中…</div>
+      </div>
+      <div id="tab-standings" class="tab-body" hidden>
+        <label class="visually-hidden" for="category-select">积分榜类别</label>
+        <select id="category-select">
+          <option value="hypercar_manufacturers">Hypercar 制造商</option>
+          <option value="hypercar_teams">Hypercar 车队世界杯</option>
+          <option value="hypercar_drivers">Hypercar 车手</option>
+          <option value="lmgt3_teams">LMGT3 车队</option>
+          <option value="lmgt3_drivers">LMGT3 车手</option>
+        </select>
+        <div id="standings-body"><div class="state-note">加载中…</div></div>
+      </div>
+      <p class="source-note">数据来源：<a id="source-link" href="https://www.fiawec.com/en/season/2026" target="_blank" rel="noopener">FIA WEC 官网</a> · 每站正赛结果逐步补充中 · 标志与背景图 © FIA WEC / ACO</p>
+    </aside>
+  </main>
+
+  <script src="marked.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

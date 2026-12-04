@@ -1,0 +1,417 @@
+{
+ "races": [
+  {
+   "round": 1,
+   "name": "Qatar 1812km",
+   "country": "QAT",
+   "circuit": "Lusail International Circuit",
+   "month": "2025-02",
+   "format": "1812 km",
+   "season": 2025
+  },
+  {
+   "round": 2,
+   "name": "6 Hours of Imola",
+   "country": "ITA",
+   "circuit": "Autodromo Enzo e Dino Ferrari",
+   "month": "2025-04",
+   "format": "6 Hours",
+   "season": 2025
+  },
+  {
+   "round": 3,
+   "name": "TotalEnergies 6 Hours of Spa-Francorchamps",
+   "country": "BEL",
+   "circuit": "Circuit de Spa-Francorchamps",
+   "month": "2025-05",
+   "format": "6 Hours",
+   "season": 2025
+  },
+  {
+   "round": 4,
+   "name": "24 Hours of Le Mans",
+   "country": "FRA",
+   "circuit": "Circuit de la Sarthe",
+   "month": "2025-06",
+   "format": "24 Hours",
+   "season": 2025
+  },
+  {
+   "round": 5,
+   "name": "Rolex 6 Hours of São Paulo",
+   "country": "BRA",
+   "circuit": "Autódromo José Carlos Pace (Interlagos)",
+   "month": "2025-07",
+   "format": "6 Hours",
+   "season": 2025
+  },
+  {
+   "round": 6,
+   "name": "Lone Star Le Mans",
+   "country": "USA",
+   "circuit": "Circuit of the Americas",
+   "month": "2025-09",
+   "format": "6 Hours",
+   "season": 2025
+  },
+  {
+   "round": 7,
+   "name": "6 Hours of Fuji",
+   "country": "JPN",
+   "circuit": "Fuji Speedway",
+   "month": "2025-09",
+   "format": "6 Hours",
+   "season": 2025
+  },
+  {
+   "round": 8,
+   "name": "Bapco Energies 8 Hours of Bahrain",
+   "country": "BHR",
+   "circuit": "Bahrain International Circuit",
+   "month": "2025-11",
+   "format": "8 Hours",
+   "season": 2025
+  }
+ ],
+ "standings": [
+  {
+   "season": 2025,
+   "category": "hypercar_manufacturers",
+   "pos": 1,
+   "entity": "Ferrari",
+   "manufacturer": "Ferrari",
+   "points": 245
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_manufacturers",
+   "pos": 2,
+   "entity": "Toyota",
+   "manufacturer": "Toyota",
+   "points": 171
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_manufacturers",
+   "pos": 3,
+   "entity": "Porsche",
+   "manufacturer": "Porsche",
+   "points": 165
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_manufacturers",
+   "pos": 4,
+   "entity": "Cadillac",
+   "manufacturer": "Cadillac",
+   "points": 158
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_manufacturers",
+   "pos": 5,
+   "entity": "BMW",
+   "manufacturer": "BMW",
+   "points": 87
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_manufacturers",
+   "pos": 6,
+   "entity": "Alpine",
+   "manufacturer": "Alpine",
+   "points": 86
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_manufacturers",
+   "pos": 7,
+   "entity": "Peugeot",
+   "manufacturer": "Peugeot",
+   "points": 84
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_manufacturers",
+   "pos": 8,
+   "entity": "Aston Martin",
+   "manufacturer": "Aston Martin",
+   "points": 24
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_teams",
+   "pos": 1,
+   "entity": "AF Corse",
+   "car_number": "83",
+   "manufacturer": "Ferrari",
+   "team": "AF Corse",
+   "points": 252
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_teams",
+   "pos": 2,
+   "entity": "Proton Competition",
+   "car_number": "99",
+   "manufacturer": "Porsche",
+   "team": "Proton Competition",
+   "points": 162
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 1,
+   "entity": "Alessandro Pier Guidi / Antonio Giovinazzi / James Calado",
+   "car_number": "51",
+   "manufacturer": "Ferrari",
+   "drivers": [
+    "Alessandro Pier Guidi",
+    "Antonio Giovinazzi",
+    "James Calado"
+   ],
+   "points": 133
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 2,
+   "entity": "Robert Kubica / Yifei Ye",
+   "car_number": "83",
+   "manufacturer": "Ferrari",
+   "drivers": [
+    "Robert Kubica",
+    "Yifei Ye"
+   ],
+   "points": 117
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 3,
+   "entity": "Antonio Fuoco / Miguel Molina / Nicklas Nielsen",
+   "car_number": "50",
+   "manufacturer": "Ferrari",
+   "drivers": [
+    "Antonio Fuoco",
+    "Miguel Molina",
+    "Nicklas Nielsen"
+   ],
+   "points": 98
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 4,
+   "entity": "Kévin Estre / Laurens Vanthoor",
+   "car_number": "6",
+   "manufacturer": "Porsche",
+   "drivers": [
+    "Kévin Estre",
+    "Laurens Vanthoor"
+   ],
+   "points": 94
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 5,
+   "entity": "Alex Lynn / Norman Nato / Will Stevens",
+   "car_number": "12",
+   "manufacturer": "Cadillac",
+   "drivers": [
+    "Alex Lynn",
+    "Norman Nato",
+    "Will Stevens"
+   ],
+   "points": 93
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 6,
+   "entity": "Kamui Kobayashi / Mike Conway / Nyck de Vries",
+   "car_number": "7",
+   "manufacturer": "Toyota",
+   "drivers": [
+    "Kamui Kobayashi",
+    "Mike Conway",
+    "Nyck de Vries"
+   ],
+   "points": 89
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 7,
+   "entity": "Brendon Hartley / Ryō Hirakawa / Sébastien Buemi",
+   "car_number": "8",
+   "manufacturer": "Toyota",
+   "drivers": [
+    "Brendon Hartley",
+    "Ryō Hirakawa",
+    "Sébastien Buemi"
+   ],
+   "points": 66
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 8,
+   "entity": "Matt Campbell",
+   "car_number": "6",
+   "manufacturer": "Porsche",
+   "drivers": [
+    "Matt Campbell"
+   ],
+   "points": 65
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 9,
+   "entity": "René Rast / Sheldon van der Linde",
+   "car_number": "20",
+   "manufacturer": "BMW",
+   "drivers": [
+    "René Rast",
+    "Sheldon van der Linde"
+   ],
+   "points": 47
+  },
+  {
+   "season": 2025,
+   "category": "hypercar_drivers",
+   "pos": 10,
+   "entity": "Earl Bamber / Jenson Button / Sébastien Bourdais",
+   "car_number": "38",
+   "manufacturer": "Cadillac",
+   "drivers": [
+    "Earl Bamber",
+    "Jenson Button",
+    "Sébastien Bourdais"
+   ],
+   "points": 46
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_teams",
+   "pos": 1,
+   "entity": "Manthey 1st Phorm",
+   "car_number": "92",
+   "manufacturer": "Porsche",
+   "team": "Manthey 1st Phorm",
+   "points": 123
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_teams",
+   "pos": 2,
+   "entity": "Vista AF Corse",
+   "car_number": "21",
+   "manufacturer": "Ferrari",
+   "team": "Vista AF Corse",
+   "points": 109
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_teams",
+   "pos": 3,
+   "entity": "Akkodis ASP Team",
+   "car_number": "87",
+   "manufacturer": "Lexus",
+   "team": "Akkodis ASP Team",
+   "points": 95
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_teams",
+   "pos": 4,
+   "entity": "Heart of Racing Team",
+   "car_number": "27",
+   "manufacturer": "Aston Martin",
+   "team": "Heart of Racing Team",
+   "points": 86
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_teams",
+   "pos": 5,
+   "entity": "TF Sport",
+   "car_number": "81",
+   "manufacturer": "Corvette",
+   "team": "TF Sport",
+   "points": 81
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_drivers",
+   "pos": 1,
+   "entity": "Riccardo Pera / Richard Lietz / Ryan Hardwick",
+   "car_number": "92",
+   "manufacturer": "Porsche",
+   "drivers": [
+    "Riccardo Pera",
+    "Richard Lietz",
+    "Ryan Hardwick"
+   ],
+   "points": 123
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_drivers",
+   "pos": 2,
+   "entity": "Alessio Rovera / François Hériau / Simon Mann",
+   "car_number": "21",
+   "manufacturer": "Ferrari",
+   "drivers": [
+    "Alessio Rovera",
+    "François Hériau",
+    "Simon Mann"
+   ],
+   "points": 109
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_drivers",
+   "pos": 3,
+   "entity": "Clemens Schmid / José María López / Petru Umbrărescu",
+   "car_number": "87",
+   "manufacturer": "Lexus",
+   "drivers": [
+    "Clemens Schmid",
+    "José María López",
+    "Petru Umbrărescu"
+   ],
+   "points": 95
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_drivers",
+   "pos": 4,
+   "entity": "Ian James / Mattia Drudi / Zacharie Robichon",
+   "car_number": "27",
+   "manufacturer": "Aston Martin",
+   "drivers": [
+    "Ian James",
+    "Mattia Drudi",
+    "Zacharie Robichon"
+   ],
+   "points": 86
+  },
+  {
+   "season": 2025,
+   "category": "lmgt3_drivers",
+   "pos": 5,
+   "entity": "Charlie Eastwood / Rui Andrade / Tom Van Rompuy",
+   "car_number": "81",
+   "manufacturer": "Corvette",
+   "drivers": [
+    "Charlie Eastwood",
+    "Rui Andrade",
+    "Tom Van Rompuy"
+   ],
+   "points": 81
+  }
+ ]
+}

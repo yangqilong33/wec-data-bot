@@ -1,0 +1,33 @@
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?copy .env.example to .env and set passwords}
+      MYSQL_DATABASE: wec_data
+      MYSQL_USER: wec
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?copy .env.example to .env and set passwords}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./server_seed.sql:/docker-entrypoint-initdb.d/01-seed.sql:ro
+    ports:
+      - "127.0.0.1:3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-p${MYSQL_ROOT_PASSWORD}"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  bot:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WEC_MYSQL_HOST: db
+    volumes:
+      - ./dingtalk_bot_secrets.json:/app/dingtalk_bot_secrets.json:ro
+      - ./docs:/app/docs:ro
+    restart: unless-stopped
+
+volumes:
+  db_data:
